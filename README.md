@@ -119,5 +119,5 @@ A circuit that amplifies that amplifies the difference between two input signals
 
 ### RESULT:
 Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and their performance was successfully tested using op-amp IC 741.
-
+BY VAGEESH 
 
